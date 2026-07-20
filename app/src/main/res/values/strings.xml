@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SgpWork</string>
+    <string name="font_open_sans_regular">fonts/OpenSans-Regular.ttf</string>
+    <string name="hint_login_pw">비밀번호 입력</string>
+</resources>

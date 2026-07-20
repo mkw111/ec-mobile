@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/loImagePlc"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/ivPhotoPlc"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:layout_marginStart="5dp"
+        android:adjustViewBounds="true"
+        android:padding="5dp"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="@+id/tvPhonePhotoPlc"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvPhonePhotoPlc"
+        app:srcCompat="@drawable/a003" />
+
+    <TextView
+        android:id="@+id/tvWorkerPhotoPlc"
+        android:layout_width="wrap_content"
+        android:layout_height="27dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/tvPhonePhotoPlc"
+        app:layout_constraintStart_toEndOf="@+id/ivPhotoPlc"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="홍길동 (gdhong)" />
+
+    <TextView
+        android:id="@+id/tvPhonePhotoPlc"
+        android:layout_width="wrap_content"
+        android:layout_height="27dp"
+        android:layout_marginStart="10dp"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/ivPhotoPlc"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="010-2514-1234" />
+
+    <TextView
+        android:id="@+id/tvDatePhotoPlc"
+        android:layout_width="wrap_content"
+        android:layout_height="27dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="10dp"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/ivPhotoPlc"
+        app:layout_constraintTop_toBottomOf="@+id/tvPhonePhotoPlc"
+        tools:text="2021-12-25 16:20:42" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

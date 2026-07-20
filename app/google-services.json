@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "502444877889",
+    "project_id": "sgpwork-8fceb",
+    "storage_bucket": "sgpwork-8fceb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502444877889:android:396111df14b8399550bec0",
+        "android_client_info": {
+          "package_name": "com.enernet.sgp.work"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "502444877889-oc3l6iudn4u4rcp0q1kie7j203e6csok.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm7glZeg5UbKe6CJ-rpxv_ZrRu44MUOgk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "502444877889-oc3l6iudn4u4rcp0q1kie7j203e6csok.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
